@@ -1,18 +1,58 @@
-.page {
-  padding: 48px 0 64px;
-  min-height: 40vh;
+.deals {
+  padding: 34px 0 64px;
+  background: #f7f7f7;
 }
 
-.page__title {
-  margin: 0 0 12px;
+.deals__container {
+  display: grid;
+  grid-template-columns: 275px 1fr;
+  gap: 34px;
+  align-items: start;
+}
+
+.deals__content {
+  min-width: 0;
+}
+
+.deals__header {
+  margin-bottom: 24px;
+}
+
+.deals__title {
+  margin: 0 0 8px;
   font-size: 28px;
   font-weight: 700;
   color: #14213d;
 }
 
-.page__lead {
+.deals__subtitle {
   margin: 0;
   font-size: 16px;
   color: #5d6780;
   line-height: 1.5;
+}
+
+.deals__mobile-filters {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .deals__container {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .deals__container > .filters {
+    display: none;
+  }
+
+  .deals__mobile-filters {
+    display: block;
+  }
+}
+
+@media (max-width: 640px) {
+  .deals {
+    padding: 20px 0 48px;
+  }
 }
